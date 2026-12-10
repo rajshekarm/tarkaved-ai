@@ -1,0 +1,6 @@
+Fictional case: missing laptop
+Charge: theft.
+E1: CCTV shows the defendant near the laptop before it disappeared, but does not show anyone taking it.
+E2: A witness saw the defendant carrying a bag but did not see its contents.
+E3: The laptop was not recovered from the defendant.
+Simulation rule: prosecution must prove guilt beyond a reasonable doubt. Presence alone does not establish theft.
