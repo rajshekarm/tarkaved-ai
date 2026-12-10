@@ -2,7 +2,7 @@
     <modelVersion>4.0.0</modelVersion>
     <parent>
         <groupId>com.lexarena</groupId>
-        <artifactId>lexarena</artifactId>
+        <artifactId>tarkaved-ai</artifactId>
         <version>0.1.0</version></parent>
     <artifactId>defense-agent</artifactId>
     <dependencies>

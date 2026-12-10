@@ -1,4 +1,4 @@
-package com.lexarena;
+package com.tarkaved;
 import org.springframework.boot.*;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 import dev.langchain4j.service.*;
