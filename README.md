@@ -1,6 +1,10 @@
-# LexArena
+# TarkaVed AI (तर्कवेद)
 
-LexArena is a small Java project that simulates a courtroom using three AI agents. A prosecution lawyer and a defense lawyer argue a case. An AI judge decides who speaks next, asks questions and gives a verdict. No human needs to type each message.
+**Intelligence in Pursuit of Truth.**
+
+TarkaVed combines *Tarka* (logical reasoning) and *Ved* (knowledge). It is an experimental multi-agent AI research platform, starting with autonomous courtroom simulation. See [the research proposal](README-RESEARCH.md) for the motivation, methodology and long-term vision.
+
+The courtroom prototype is a small Java project that simulates a courtroom using three AI agents. A prosecution lawyer and a defense lawyer argue a case. An AI judge decides who speaks next, asks questions and gives a verdict. No human needs to type each message.
 
 ## How it works
 
