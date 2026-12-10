@@ -52,7 +52,7 @@ java -jar defense-agent/target/defense-agent-0.1.0.jar
 
 Start the judge first. It listens on localhost port 9000. Each process exits when the trial ends. The judge prints the transcript and outcome. Mock decisions are scripted solely for testing; they are not AI reasoning.
 
-For real AI, set `AI_MODE=live` and `OPENAI_API_KEY` in all three terminals before starting the applications. Optionally set `AI_MODEL` (default `gpt-4.1-mini`). API usage may cost money. Do not commit your key. Configuration also supports `TCP_HOST`, `TCP_PORT`, `MAX_TURNS` and `CASE_FILE` (judge only). Run from the project root so the default case path resolves.
+For real AI, set `AI_MODE=live` and `OPENAI_API_KEY` in all three terminals before starting the applications. Optionally set `AI_MODEL` (default `gpt-4.1-mini`). API usage may cost money. Configuration also supports `TCP_HOST`, `TCP_PORT`, `MAX_TURNS` and `CASE_FILE` (judge only). Run from the project root so the default case path resolves.
 
 ## Use cases
 
