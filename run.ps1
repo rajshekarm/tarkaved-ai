@@ -1,10 +1,25 @@
 $ErrorActionPreference = "Stop"
 Set-Location $PSScriptRoot
 
+
+
 Write-Host "Building TarkaVed AI..." -ForegroundColor Cyan
 
 
+# Load environment variables from .env
+Get-Content "$PSScriptRoot\.env" | ForEach-Object {
+    if ($_ -match '^\s*([^#=\s]+)\s*=(.*)$') {
+        $key = $Matches[1].Trim()
+        $value = $Matches[2].Trim()
 
+        [System.Environment]::SetEnvironmentVariable(
+            $key, $value, "Process"
+        )
+    }
+}
+
+Write-Host "AI Mode: $env:AI_MODE"
+Write-Host "AI Model: $env:AI_MODEL"
 
 Write-Host "Starting Judge Agent..." -ForegroundColor Green
 
